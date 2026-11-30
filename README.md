@@ -8,6 +8,8 @@ full-README modal view.
 This is the open, generic, "bring your own repos" template version —
 public domain / do what you like with it (see [LICENSE](LICENSE)).
 
+![Utility Browser Free screenshot — category headings, colored tiles, and an expanded switch summary](screenshot.jpg)
+
 ## Quick start
 
 1. Install the one dependency:
